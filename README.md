@@ -94,23 +94,23 @@ Main Tables
 
 ## Installation Guide
 
- # Clone Repository
+ ### Clone Repository
 
 bash git clone https://github.com/yourusername/Hospital-Management-System.git
 
 
- # Open Project
+ ### Open Project
 
 Open the project in IntelliJ IDEA or Eclipse.
 
- # Database Setup
+ ### Database Setup
 
 * Install MySQL
 * Create the project database
 * Import the SQL file
 * Update username and password in `conn.java`
 
- # Run
+ ### Run
 
 Execute
 Login.java
